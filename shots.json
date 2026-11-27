@@ -1,0 +1,26 @@
+[
+  {
+    "file": "1-home-desktop.jpg",
+    "path": "#/",
+    "viewport": { "width": 1280, "height": 800 },
+    "description": "Desktop home: hero, stats bar, search and filters, and the first rows of the deal grid."
+  },
+  {
+    "file": "2-filtered-50-off.jpg",
+    "path": "#/?min=50&sort=discount",
+    "viewport": { "width": 1280, "height": 800 },
+    "description": "Desktop home with the 50%-off minimum and biggest-discount sort applied: 16 of 44 deals, count visible."
+  },
+  {
+    "file": "3-deal-detail.jpg",
+    "path": "#/deal/tcl-qm8l-65",
+    "viewport": { "width": 1280, "height": 800 },
+    "description": "Desktop deal detail for the TCL QM8L 65-inch TV with full facts and verdict."
+  },
+  {
+    "file": "4-home-phone.jpg",
+    "path": "#/",
+    "viewport": { "width": 390, "height": 844 },
+    "description": "Phone home at 390x844 with the sticky search/filter bar and a single-column card."
+  }
+]
